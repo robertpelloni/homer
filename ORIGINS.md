@@ -145,3 +145,20 @@ the same translations most Kindle classics editions carry. The
 base ruling and the slot confirmation remain Robert's
 (widget 84f8a6f4); the Kindle ownership is recorded here as
 fact, not treated as that confirmation.
+
+## DECISION — base text and slot (Dec 21, 2026)
+
+**DECIDED** by Robert (main chat, Dec 21, 2026 ~04:20 EST,
+widget-84f8a6f4): "Confirm both bases — Butler for Homer,
+Gutenberg Globe for Shakespeare."
+
+- **Base: Samuel Butler's prose translations** — the Iliad
+  (1898) and the Odyssey (1900), the §3 recommendation,
+  confirmed as recommended.
+- **Slot: after the mid shelf, before the giants**, as
+  recommended — the poems staged internally (Iliad, then
+  Odyssey; 24 + 24 books).
+- Robert's Kindle editions stand as his reference/reading
+  copies alongside (ownership note above). Neither poem
+  generates until the slot arrives; the slot now executes
+  without a further ruling.
