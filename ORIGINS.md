@@ -131,3 +131,17 @@ after the holy-books shelf. Within the wider map Homer also
 stands at the head of the correlative shelf bible3 calls Tier 4:
 the Sumerian corpus is older, but Homer is where the Western
 tradition's own memory starts.
+
+## Ownership note (Dec 21, 2026)
+
+Robert owns this work in his **Amazon Kindle account**
+(his report, main chat, Dec 21, 2026 ~04:18 EST). Recorded as
+his reference/reading copies. Practical note, already given in
+main: Kindle editions are DRM reading copies, not a
+machine-usable source text — the generation base still needs
+text files. The lane recommendation stands (see the base
+section of this dossier); the public-domain bases it names are
+the same translations most Kindle classics editions carry. The
+base ruling and the slot confirmation remain Robert's
+(widget 84f8a6f4); the Kindle ownership is recorded here as
+fact, not treated as that confirmation.
